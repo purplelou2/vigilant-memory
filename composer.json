@@ -1,0 +1,25 @@
+{
+  "name": "purplelou2/vigilant-memory",
+  "description": "A Craft CMS project",
+  "type": "project",
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "require": {
+    "php": "^8.0.2",
+    "craftcms/cms": "^4.0.0"
+  },
+  "require-dev": {
+    "yiisoft/yii2-debug": "^2.1.0",
+    "yiisoft/yii2-gii": "^2.2.0"
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true,
+    "platform": {
+      "php": "8.0.2"
+    }
+  },
+  "scripts": {
+    "post-create-project-cmd": "@php craft install/check"
+  }
+}
